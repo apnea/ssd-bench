@@ -1,0 +1,6 @@
+results/
+*.csv
+*.json
+*.err
+.watchtest
+.fio_profile_data
